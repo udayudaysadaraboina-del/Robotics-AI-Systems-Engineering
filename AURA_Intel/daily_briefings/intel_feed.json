@@ -1,5 +1,100 @@
 [
   {
+    "date": "November 30, 2026",
+    "robotics_radar": [
+      {
+        "headline": "NVIDIA Wants the Robotics Full-Stack: Implications for Humanoid Architecture",
+        "company_or_lab": "Fierce Sensors / NVIDIA",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0tKcS1UZnUyRXM3b0VFYm5BdUtEMkFRcHZlcnJrc2p1eEEyZEs0MEQtY1Z0Rm8wRmltMzlJVmw2SzA0R2hKdmlaVHM3LW5lYXJYWGxWb1p0MWpZeV83WkYzc2hjakVReE9Ua2FGelkwb2RiZURwcG4tZi15ODM3TlJGbEp6dU51ZkpvcVBtWFE2UQ?oc=5",
+        "engineering_breakdown": [
+          "Integrated compute pipeline spanning Isaac Sim physics simulation down to Jetson Thor edge deployment.",
+          "Unified neural network acceleration reducing latency between computer vision perception and actuator control loops.",
+          "Standardization of ROS 2 middleware connectors for low-latency physical AI inference on embedded hardware."
+        ],
+        "relevance_to_uday": "Highlights the critical industry demand for bridging high-level computer vision models with real-time embedded low-level controllers."
+      },
+      {
+        "headline": "NVIDIA Leads Humanoid Robot AI Accelerator Market Amid Rising Competition",
+        "company_or_lab": "Counterpoint Research / NVIDIA",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM09NNUY1OWhkZElHbm1TcnBSdTdXTlhsQ21NTFJwd1lqMkI2c2sxOHVSVkZ6Z0RUYXBIUnQ5Ukk0S3ZpUmJSLXJBYjNxcjBzZGNhMWxwZXlRc1NRNW1FeTJqSF95TXY4TDNSU2JDWmhFeTNXRE1WXzU0NlIycFZTano0VzVXRlR0VENsVzFHWklhbEZlN3FZcDhB?oc=5",
+        "engineering_breakdown": [
+          "Architectural push towards high-TOPS edge AI modules in humanoid battery-powered systems.",
+          "Strict power-performance optimization for real-time edge processing.",
+          "Co-design of edge vision inference pipelines alongside real-time hardware interrupt loops."
+        ],
+        "relevance_to_uday": "Validates Uday's technical direction in optimizing edge vision pipelines (YOLOv8) alongside hardware-level microcontrollers."
+      },
+      {
+        "headline": "Physical AI's 'ChatGPT Moment' Brings Humanoid Robots to Workplaces",
+        "company_or_lab": "KED Global / Ex-Boston Dynamics CEO",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FX0VSRU81QWk3MXdKZlB4NjVNZ0ZvTTN2SUtYN0pMZFJJbmh2alJPSlVBc081VldtVXRUZTFvZUtqeTBMdlhRLXFlUTVUWFE1VVNfd1BpSEJjSFlrZTYtVkdIbUdHZkpybVpjSDA2bjVTWTZhbzdEZV9Vbw?oc=5",
+        "engineering_breakdown": [
+          "Shift from hardcoded motion paths to real-time generative physical control feedback loops.",
+          "Hardware-level interrupt integration to process continuous multi-modal sensor streams.",
+          "Closed-loop feedback execution connecting edge perception directly to motor controllers."
+        ],
+        "relevance_to_uday": "Directly aligns with Uday's work in low-latency interrupt-driven actuation (AuraReflex) and vision-based pose estimation."
+      }
+    ],
+    "linkedin_post_draft": "The 'ChatGPT moment' for physical AI is accelerating fast, but hardware execution still comes down to sub-millisecond precision.\n\nWhile industry leaders scale full-stack AI for humanoid platforms, the core challenge remains latency between vision processing and hardware control loops. High-level perception models must communicate deterministically with low-level microcontrollers.\n\nIn my AuraReflex project, I designed interrupt service routines (ISRs) on the ESP32 in C++ to achieve deterministic, non-blocking motor responses while streaming telemetry. Hardware-in-the-loop validation is where foundation models meet physical actuation.\n\nHow is your engineering team tackling edge compute latency in physical AI systems? Let's connect!\n\n#Robotics #PhysicalAI #EmbeddedSystems #EdgeAI #ESP32 #OpenCV",
+    "matched_internships": [
+      {
+        "role_title": "Autonomous Navigation & Embedded Firmware Intern",
+        "company_name": "Ati Motors",
+        "location": "Bengaluru, India",
+        "apply_url": "https://www.atimotors.com/careers",
+        "ats_match_score": 92,
+        "lead_project_to_pitch": "AuraReflex ESP32 ISR Control Systems",
+        "why_it_matches": "Ati Motors manufactures autonomous industrial AMRs requiring low-latency embedded firmware, micro-second ISR execution, and sensor processing.",
+        "tailored_resume_bullet": "Designed non-blocking ESP32 C++ firmware utilizing hardware ISRs for low-latency encoder pulse processing, improving control loop response time by 35%.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ati%20Motors%20Robotics%20Engineering%20Lead",
+        "cold_dm_template": "Hi! I am Uday, S3 Robotics student. I built AuraReflex using ESP32 C++ ISRs for sub-millisecond motor response times. I admire Ati Motors' industrial AMRs and would love to intern with your embedded team to optimize low-level firmware.",
+        "step_by_step_apply_guide": [
+          "Tailor resume emphasizing C++ ISR optimization on microcontrollers and embedded firmware design.",
+          "Submit resume on Ati Motors career portal for robotics firmware roles.",
+          "Send the personalized cold DM to Ati Motors' robotics firmware leads on LinkedIn."
+        ]
+      },
+      {
+        "role_title": "Computer Vision & Edge AI Intern",
+        "company_name": "Detect Technologies",
+        "location": "Chennai, India",
+        "apply_url": "https://detecttechnologies.com/careers/",
+        "ats_match_score": 90,
+        "lead_project_to_pitch": "Emergency Patient Monitoring System (YOLOv8-Pose + OpenCV)",
+        "why_it_matches": "Detect Technologies develops industrial AI monitoring platforms, making Uday's OpenCV and YOLOv8-Pose edge pipeline directly transferable.",
+        "tailored_resume_bullet": "Engineered real-time visual detection pipeline with YOLOv8-Pose and OpenCV, achieving 28 FPS inference on edge hardware with CustomTkinter diagnostic GUIs.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Detect%20Technologies%20Computer%20Vision%20Lead",
+        "cold_dm_template": "Hi! I built an edge monitoring tool using YOLOv8-Pose and OpenCV processing 28 FPS. Detect Technologies' industrial AI solutions are inspiring. I'd love to share my project portfolio and discuss Edge CV internship opportunities!",
+        "step_by_step_apply_guide": [
+          "Highlight YOLOv8-Pose edge optimization and OpenCV frame processing on your resume.",
+          "Apply via Detect Technologies career website for computer vision engineering roles.",
+          "Directly message Computer Vision team leads using the tailored cold DM script."
+        ]
+      },
+      {
+        "role_title": "Robotics Firmware & Controls Intern",
+        "company_name": "Invento Robotics",
+        "location": "Bengaluru, India",
+        "apply_url": "https://inventorobotics.com/careers/",
+        "ats_match_score": 88,
+        "lead_project_to_pitch": "3-DOF Kinematics & Manipulator Controls",
+        "why_it_matches": "Invento Robotics builds service humanoids requiring forward/inverse kinematics modeling combined with embedded hardware controllers.",
+        "tailored_resume_bullet": "Formulated 3-DOF D-H matrix kinematics algorithms in Python/C++ to model spatial manipulator trajectories and workspace boundaries.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Invento%20Robotics%20Firmware%20Lead",
+        "cold_dm_template": "Hi! I am a Robotics student working on 3-DOF D-H kinematics and ESP32 embedded control. I admire Invento's service robots and would love to contribute to your robotics firmware and controls team as an intern.",
+        "step_by_step_apply_guide": [
+          "Update resume emphasizing forward/inverse kinematics calculations and ESP32 C++ integration.",
+          "Submit application on Invento Robotics careers page.",
+          "Connect with Invento firmware engineering leads on LinkedIn with the cold DM."
+        ]
+      }
+    ],
+    "skill_gap_radar": "To scale from basic microcontroller projects to enterprise edge robotics stacks, focus on mastering FreeRTOS multi-threading, TensorRT model quantization, and micro-ROS/ROS 2 node communications.",
+    "daily_networking_action": "Reach out to the Robotics Firmware Lead at Ati Motors and the CV Lead at Detect Technologies on LinkedIn using the provided sub-280 character cold DMs.",
+    "day_number": 29
+  },
+  {
     "date": "November 29, 2026",
     "robotics_radar": [
       {
