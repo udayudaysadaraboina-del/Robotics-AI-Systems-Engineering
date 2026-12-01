@@ -1,5 +1,103 @@
 [
   {
+    "date": "December 01, 2026",
+    "robotics_radar": [
+      {
+        "headline": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+        "company_or_lab": "NVIDIA",
+        "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb182Z3ZoSTk5WnFWeGc3ak9hT2NDaHhiRm9hUXhaNTZTOTB5Y0JYZ3hha2cwOXN4NTkxSXNXc1JZUGVVT1VCR0pzczBOT1hhdGd2ZHhNQVNodTl5a2JpVjZkSWVwTlAybG90NWdBRURxeEUycjNLQkE5UzlKTUxOcWZsT1FMa1ZuMVUzQUpNQ2hfZ3lXV0laOG1mZkVTbjJ2d2xxUFdSbm1DamdWeHpPSmZndXBTMFlzUVF2dUtWM1g0XzJYbjc4R0NsSDJhMXBWdHB3MG1RM1FRUQ?oc=5",
+        "engineering_breakdown": [
+          "Infrastructure scaling for physical AI workloads and high-throughput real-time inference",
+          "Edge-to-cloud integration for distributed robotic perception stacks",
+          "Accelerated simulation frameworks for robot learning and synthetic data generation"
+        ],
+        "relevance_to_uday": "Directly impacts how edge perception pipelines like YOLOv8-Pose are deployed at scale on hardware accelerators."
+      },
+      {
+        "headline": "Robotics in 2026: A Historic Year for Humanoids and Physical AI",
+        "company_or_lab": "Mike Kalil Research",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCYUN1RS1OV1Btd0dRWlVmTklycHU5LVp0YTNjVmMtcDdoVTRzQWdhOXJ2Z3AxeDB4bmZUdm5PMjY3V1NtNE5VRUk2SWoxS1dudGFiS3ZuSQ?oc=5",
+        "engineering_breakdown": [
+          "Convergence of foundation models with whole-body humanoid control",
+          "Advanced sensor fusion combining multi-camera setups with tactile feedback",
+          "Deterministic real-time execution loops for bipedal balancing and manipulation"
+        ],
+        "relevance_to_uday": "Validates the importance of mastering multi-DOF kinematics and deterministic firmware loops like ESP32 C++ ISRs."
+      },
+      {
+        "headline": "NVIDIA GTC DC: 5 Robotics Partners, 2028 Quantum Goal",
+        "company_or_lab": "Shattered / NVIDIA Ecosystem",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGpxWHhIM20wTml5Z01HT25Kb09QekcxQVVCMTBQeXhTR1NVbE8ycFVQY2dEVUdTa1NzVHprVEw0b0h3YnNKSldTV1l4VG9HNkFqRzNvVVRZVEkxQzAwQmVGUko3UjlCWkdXeFlwNDNVVkc2MlVhSHg1c3RWR1R3MXgzWW9VbUVCelpydXZqU0NNd3VIUk9RM3hDRXQ0UWxsWWtj?oc=5",
+        "engineering_breakdown": [
+          "Ecosystem expansion integrating specialized hardware partners into Isaac Sim and JetPack",
+          "Low-latency communication protocols between distributed edge nodes",
+          "Standardized sensor driver architectures for heterogeneous robotic payloads"
+        ],
+        "relevance_to_uday": "Highlights industry demand for engineers who understand both high-level vision frameworks and low-level embedded hardware interfaces."
+      }
+    ],
+    "linkedin_post_draft": "Day 30 of my robotics engineering journey! Today I was analyzing how modern physical AI and humanoid architectures depend heavily on deterministic low-level control loops alongside high-throughput perception. In my project AuraReflex, I built ESP32 C++ ISR-driven architectures to minimize interrupt latency, while my Emergency Patient Monitoring system leverages YOLOv8-Pose and OpenCV for real-time inference. Checking out portfolios and robotics architectures: https://udayudaysadaraboina-del.github.io/Robotics-AI-Systems-Engineering/ Let us build the future of autonomous systems! #Robotics #EmbeddedSystems #ComputerVision #PhysicalAI #ESP32 #YOLOv8",
+    "matched_internships": [
+      {
+        "role_title": "Embedded Firmware Intern",
+        "company_name": "Grayscale AI",
+        "location": "Bengaluru, India / Remote",
+        "apply_url": "https://www.grayscale.ai/careers",
+        "ats_match_score": 92,
+        "lead_project_to_pitch": "AuraReflex",
+        "why_it_matches": "Requires deep understanding of microcontroller interrupts, C++, and low-latency sensor processing matching your ESP32 C++ ISR work.",
+        "tailored_resume_bullet": "Engineered low-latency C++ ISR pipelines on ESP32 microcontrollers in AuraReflex, achieving deterministic interrupt response times for high-frequency sensor reading.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Grayscale%20AI%20embedded%20engineer",
+        "cold_dm_template": "Hi! I'm Uday, an S3 Robotics & AI undergrad. I built AuraReflex using ESP32 C++ ISRs for deterministic low-latency edge execution. Would love to contribute to Grayscale AI's embedded firmware team as an intern!",
+        "step_by_step_apply_guide": [
+          "Go to the Grayscale AI careers page and locate the Embedded Firmware Intern role.",
+          "Customize your resume highlighting your ESP32 C++ ISR and real-time firmware projects.",
+          "Submit your application and portfolio link (https://udayudaysadaraboina-del.github.io/Robotics-AI-Systems-Engineering/).",
+          "Reach out to an embedded engineer at Grayscale AI using the provided cold DM template."
+        ]
+      },
+      {
+        "role_title": "Computer Vision Intern",
+        "company_name": "Starkey India",
+        "location": "Bengaluru, India",
+        "apply_url": "https://www.starkey.com/careers",
+        "ats_match_score": 89,
+        "lead_project_to_pitch": "Emergency Patient Monitoring System",
+        "why_it_matches": "Directly aligns with your experience in building real-time vision pipelines using YOLOv8-Pose and OpenCV for vital tracking.",
+        "tailored_resume_bullet": "Developed an Emergency Patient Monitoring system integrating YOLOv8-Pose and OpenCV to perform real-time human pose estimation and anomaly detection.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Starkey%20computer%20vision%20engineer",
+        "cold_dm_template": "Hi! I'm Uday, a Robotics & AI student. I recently built a real-time Emergency Patient Monitoring system using YOLOv8-Pose and OpenCV. I'd love to bring my computer vision skills to Starkey as an intern!",
+        "step_by_step_apply_guide": [
+          "Visit Starkey careers and search for computer vision or AI internship openings.",
+          "Ensure your resume emphasizes YOLOv8-Pose, OpenCV, and real-time edge AI deployment.",
+          "Submit the application attaching your GitHub repository links.",
+          "Connect with a CV engineer at Starkey on LinkedIn with a short introductory note."
+        ]
+      },
+      {
+        "role_title": "Robotics Controls Intern",
+        "company_name": "Solinas Integrity",
+        "location": "Chennai, India",
+        "apply_url": "https://www.solinas.in/careers",
+        "ats_match_score": 87,
+        "lead_project_to_pitch": "3-DOF Manipulator Kinematics",
+        "why_it_matches": "Matches your competency in manipulator kinematics, mathematical modeling, and mechatronic system design.",
+        "tailored_resume_bullet": "Implemented 3-DOF Denavit-Hartenberg (D-H) kinematics algorithms to model manipulator workspace and joint trajectories accurately.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Solinas%20Integrity%20robotics%20engineer",
+        "cold_dm_template": "Hi! I'm Uday, studying Robotics & AI at Amrita. I have hands-on experience implementing 3-DOF D-H kinematics and embedded control. Would love to discuss robotics internship opportunities at Solinas!",
+        "step_by_step_apply_guide": [
+          "Head to the Solinas Integrity careers site and review active robotics openings.",
+          "Highlight your kinematic modeling and C++/Python embedded control projects on your resume.",
+          "Apply via their online application portal.",
+          "Send a targeted message to a robotics team member at Solinas using the provided template."
+        ]
+      }
+    ],
+    "skill_gap_radar": "To reach top-tier humanoid and physical AI labs, focus on bridging your C++ microcontroller skills with ROS2 (Robot Operating System) middleware and Docker-based edge containerization.",
+    "daily_networking_action": "Reach out to 2 embedded firmware or computer vision engineers on LinkedIn using the provided cold DM template to share your portfolio.",
+    "day_number": 30
+  },
+  {
     "date": "November 30, 2026",
     "robotics_radar": [
       {
