@@ -1,5 +1,5 @@
 {
-  "days_completed": 34,
+  "days_completed": 35,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -102,7 +102,10 @@
     "eb48df7a7584fb32d7e3e1a6e203e158",
     "be9ccce2b8605ea14fe9c6b72d3ba8ad",
     "73aaa3c4a89a2688fba347399e22ac10",
-    "e2e2ed0247e50a5daff77a4f606313e3"
+    "e2e2ed0247e50a5daff77a4f606313e3",
+    "9eb052db71fed7172aaf1c7909354cb2",
+    "8451440f895cb36b88a253d7ddf98e2b",
+    "8914ce2a694a2cc9f2fdd0924b5a7c9c"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -206,12 +209,12 @@
     "b4168a208e34543eb5b93f1655c82dd2",
     "e5a51a20753b5e17d4a76714b01b7ddc",
     "378ccf96547b232063ac76a9426e121f",
-    "38e316acc1513bb6d0eff17941c97dd0"
+    "38e316acc1513bb6d0eff17941c97dd0",
+    "fa424e138844298de521015d9995c5fe",
+    "4bd5b22a72fec1c3441465fc5e1ae8f7",
+    "ae9c4ad16ff9839964db5c98972256e3"
   ],
   "recent_companies": [
-    "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)",
-    "CynLr (Cybernetics Laboratory) (Robotics & Embedded Firmware Intern)",
-    "Addverb Technologies (Embedded Systems & Edge-AI Intern)",
     "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)",
     "Ati Motors (Autonomous Systems & Edge-AI Intern)",
     "GreyOrange (Embedded Firmware Engineering Intern)",
@@ -248,12 +251,12 @@
     "Hi-Tech Robotic Systemz (Robotics Kinematics & Firmware Intern)",
     "CynLr (Cybernetics Laboratory) (Robotics Software & Embedded Vision Intern)",
     "Unbox Robotics (Autonomous Systems Firmware & Perception Intern)",
-    "EyeROV (IROV Technologies) (Embedded Robotics Firmware Intern)"
+    "EyeROV (IROV Technologies) (Embedded Robotics Firmware Intern)",
+    "Sastra Robotics (Robotics Firmware & Embedded Intern)",
+    "Grayscale AI (Computer Vision & Edge AI Intern)",
+    "Planys Technologies (Robotics Software & Kinematics Intern)"
   ],
   "recent_headlines": [
-    "NVIDIA works with global robotics leaders to make physical AI a reality - The Robot Report",
-    "The Future of Factory AI Is Being Shaped by Siemens and NVIDIA and Explored by BMA Conventions in Dallas, TX - Robotics Tomorrow",
-    "Nvidia Isaac and GR00T: The Race for Robot AI Platform Dominance - Science Monitor - \uc0ac\uc774\uc5b8\uc2a4\ubaa8\ub2c8\ud130",
     "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots - Boston Dynamics",
     "Siemens and NVIDIA Partner to Drive Factory AI and Industrial Metaverse",
     "NVIDIA Collaborates with Global Robotics Leaders to Accelerate Physical AI",
@@ -290,6 +293,9 @@
     "Robotics in 2026: A Historic Year for Humanoids and Physical AI Embodiment",
     "Top 10 Robotics Stories Highlight Humanoid Actuation and Logistics Automation Surges",
     "Samsung and LG Target CES 2027 to Unveil Production-Ready Bipedal Humanoids",
-    "NVIDIA Expands National Physical AI Infrastructure for Robotics and Healthcare Simulation"
+    "NVIDIA Expands National Physical AI Infrastructure for Robotics and Healthcare Simulation",
+    "Top 10 robotics stories of November 2026",
+    "Late to the race: Samsung and LG eye CES 2027 to debut bipedal humanoids",
+    "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research"
   ]
 }
