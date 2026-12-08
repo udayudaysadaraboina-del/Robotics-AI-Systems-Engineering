@@ -1,5 +1,5 @@
 {
-  "days_completed": 35,
+  "days_completed": 36,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -105,7 +105,10 @@
     "e2e2ed0247e50a5daff77a4f606313e3",
     "9eb052db71fed7172aaf1c7909354cb2",
     "8451440f895cb36b88a253d7ddf98e2b",
-    "8914ce2a694a2cc9f2fdd0924b5a7c9c"
+    "8914ce2a694a2cc9f2fdd0924b5a7c9c",
+    "ab6efa14210b4b2bad20cc97fc973ebc",
+    "5d6b86a28210c93e9b74c3c1fd52de1b",
+    "439995db6d5d824357bcfaac94cb14b0"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -212,12 +215,12 @@
     "38e316acc1513bb6d0eff17941c97dd0",
     "fa424e138844298de521015d9995c5fe",
     "4bd5b22a72fec1c3441465fc5e1ae8f7",
-    "ae9c4ad16ff9839964db5c98972256e3"
+    "ae9c4ad16ff9839964db5c98972256e3",
+    "f683766f422b9ca3a18b7ee1c7ac4e1a",
+    "cbf8eb00726e384bcaa1199584adc7e1",
+    "78ad918f8527fd470e71958f40a638e3"
   ],
   "recent_companies": [
-    "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)",
-    "Ati Motors (Autonomous Systems & Edge-AI Intern)",
-    "GreyOrange (Embedded Firmware Engineering Intern)",
     "Niqo Robotics (Computer Vision & Embedded Systems Intern)",
     "Detect Technologies (Edge AI & Embedded Robotics Intern)",
     "Torc Robotics (India) (Autonomous Systems & Perception Intern)",
@@ -254,12 +257,12 @@
     "EyeROV (IROV Technologies) (Embedded Robotics Firmware Intern)",
     "Sastra Robotics (Robotics Firmware & Embedded Intern)",
     "Grayscale AI (Computer Vision & Edge AI Intern)",
-    "Planys Technologies (Robotics Software & Kinematics Intern)"
+    "Planys Technologies (Robotics Software & Kinematics Intern)",
+    "Addverb Technologies (Robotics Embedded Firmware Intern)",
+    "Tonbo Imaging (Computer Vision & Edge Perception Intern)",
+    "Systemantics India (Robotics Software & Motion Control Intern)"
   ],
   "recent_headlines": [
-    "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots - Boston Dynamics",
-    "Siemens and NVIDIA Partner to Drive Factory AI and Industrial Metaverse",
-    "NVIDIA Collaborates with Global Robotics Leaders to Accelerate Physical AI",
     "Boston Dynamics Expands Collaboration with NVIDIA for Humanoid Robot Perception",
     "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition",
     "NVIDIA works with global robotics leaders to make physical AI a reality",
@@ -296,6 +299,9 @@
     "NVIDIA Expands National Physical AI Infrastructure for Robotics and Healthcare Simulation",
     "Top 10 robotics stories of November 2026",
     "Late to the race: Samsung and LG eye CES 2027 to debut bipedal humanoids",
-    "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research"
+    "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+    "Samsung and LG Challenge Hyundai for Humanoid Supply Chain Dominance",
+    "Robotics Industry Shift: November 2026 Focuses on Generalist Manipulation and High-Torque Density",
+    "Samsung and LG Target CES 2027 to Debut Bipedal Humanoid Platforms"
   ]
 }
