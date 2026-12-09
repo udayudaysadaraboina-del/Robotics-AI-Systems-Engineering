@@ -1,5 +1,5 @@
 {
-  "days_completed": 36,
+  "days_completed": 37,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -108,7 +108,10 @@
     "8914ce2a694a2cc9f2fdd0924b5a7c9c",
     "ab6efa14210b4b2bad20cc97fc973ebc",
     "5d6b86a28210c93e9b74c3c1fd52de1b",
-    "439995db6d5d824357bcfaac94cb14b0"
+    "439995db6d5d824357bcfaac94cb14b0",
+    "c7dc336a634ef9ed4c4ac94b45da2b93",
+    "9277988fd3b5c3ca36b42705ce237498",
+    "4b4a22fc94506434b45f653d0fac34b4"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -218,12 +221,12 @@
     "ae9c4ad16ff9839964db5c98972256e3",
     "f683766f422b9ca3a18b7ee1c7ac4e1a",
     "cbf8eb00726e384bcaa1199584adc7e1",
-    "78ad918f8527fd470e71958f40a638e3"
+    "78ad918f8527fd470e71958f40a638e3",
+    "2f6a778283329b1af00216fc1d076ce6",
+    "72abe35412be2e5983065725a90f6dca",
+    "0e46a4dd57785853e21ec90eea910f24"
   ],
   "recent_companies": [
-    "Niqo Robotics (Computer Vision & Embedded Systems Intern)",
-    "Detect Technologies (Edge AI & Embedded Robotics Intern)",
-    "Torc Robotics (India) (Autonomous Systems & Perception Intern)",
     "Sastrar Robotics (Robotics Software & Kinematics Intern)",
     "CynLr (Cybernetics Laboratory) (Robotics & Embedded Firmware Intern)",
     "Addverb Technologies (Embedded Systems & Edge-AI Intern)",
@@ -260,12 +263,12 @@
     "Planys Technologies (Robotics Software & Kinematics Intern)",
     "Addverb Technologies (Robotics Embedded Firmware Intern)",
     "Tonbo Imaging (Computer Vision & Edge Perception Intern)",
-    "Systemantics India (Robotics Software & Motion Control Intern)"
+    "Systemantics India (Robotics Software & Motion Control Intern)",
+    "Ati Motors (Robotics Embedded Systems Intern)",
+    "Gatik (Computer Vision & Edge Perception Intern)",
+    "Miko (RN Chidakashi Technologies) (Robotics Software & Controls Intern)"
   ],
   "recent_headlines": [
-    "Boston Dynamics Expands Collaboration with NVIDIA for Humanoid Robot Perception",
-    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition",
-    "NVIDIA works with global robotics leaders to make physical AI a reality",
     "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots",
     "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition - Counterpoint Research",
     "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots - Boston Dynamics",
@@ -302,6 +305,9 @@
     "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
     "Samsung and LG Challenge Hyundai for Humanoid Supply Chain Dominance",
     "Robotics Industry Shift: November 2026 Focuses on Generalist Manipulation and High-Torque Density",
-    "Samsung and LG Target CES 2027 to Debut Bipedal Humanoid Platforms"
+    "Samsung and LG Target CES 2027 to Debut Bipedal Humanoid Platforms",
+    "Awomo-0.5 Technical Report: Modular Open-Weight Foundation Models for Agile Manipulation",
+    "ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data",
+    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Competition Escalates"
   ]
 }
