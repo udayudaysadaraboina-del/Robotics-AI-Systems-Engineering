@@ -1,5 +1,5 @@
 {
-  "days_completed": 39,
+  "days_completed": 40,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -117,7 +117,10 @@
     "9e84b6ed29adf59ddc91ba5ad91e5510",
     "76d5eb6b461c4ba616780e675788598d",
     "fc8fb65864f85bdc9ae64951d56d9e5d",
-    "ea443fc61c627b7f679c48656500c020"
+    "ea443fc61c627b7f679c48656500c020",
+    "7db9340dd091a6316ad0c7518acc9096",
+    "4e8fa834e527acf7858417aa042330d8",
+    "12f1230b651462c14179c58bf62ea26d"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -236,12 +239,12 @@
     "b5b4d9e71111908a4427be85f160d06e",
     "82912d929f8289343ffdd85341782f1a",
     "caac1f7a79408edccff811549130a7af",
-    "74c65649e70dd6ac8810d06149bc7183"
+    "74c65649e70dd6ac8810d06149bc7183",
+    "e16af974336bb72f8e318df7b98a54ef",
+    "d5684e7b8755992503723700dc5bb5fe",
+    "5c6fba279d19c27ab2369b3d41a75bbd"
   ],
   "recent_companies": [
-    "Enord (Robotics Vision & Edge AI Intern)",
-    "GridBots Technologies (Robotics & Firmware Engineering Intern)",
-    "Gatik AI (Computer Vision & Edge-AI Intern)",
     "EyeROV (IROV Technologies) (Embedded Robotics Systems Intern)",
     "CyanConnode India (Robotics & Embedded Software Intern)",
     "Sigtuple Technologies (Computer Vision & Edge-AI Intern)",
@@ -278,12 +281,12 @@
     "Asimov Robotics (Robotics Software & Kinematics Intern)",
     "Addverb Technologies (Robotics Vision & Edge AI Intern)",
     "CynLr (Cybernetics Laboratory) (Embedded Firmware & Robotics Intern)",
-    "Hi-Tech Robotic Systemz (Robotics Software & Motion Control Intern)"
+    "Hi-Tech Robotic Systemz (Robotics Software & Motion Control Intern)",
+    "Tork Motors (Robotics Embedded Systems Intern)",
+    "Ati Motors (Computer Vision & Edge Perception Intern)",
+    "Gridbots Technologies (Robotics Software & Motion Control Intern)"
   ],
   "recent_headlines": [
-    "32 Robotics Companies and Startups on the Forefront of Innovation 2026",
-    "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots",
-    "Boston Dynamics\u2019 Next-Gen Humanoid Robot Integrates Google DeepMind Vision-Language-Action Models",
     "32 Robotics Companies and Startups on the Forefront of Innovation 2026",
     "Boston Dynamics Expands Collaboration with NVIDIA to Accelerate AI Capabilities in Humanoid Robots",
     "Google Gemini Is Taking Control of Humanoid Robots on Auto Factory Floors",
@@ -320,6 +323,9 @@
     "Physical AI Convergence and Bipedal Locomotion Redefining 2026 Robotics",
     "House Robotics Hearing Scrutinizes Nvidia-Unitree Compute Integration and Export Boundaries",
     "OOD-Aware Joint Trajectory Prediction and Planning for Autonomous Systems Using Contrastive Latent Filtering",
-    "Kresling Origami Locomotor Achieves Granular Terrain Mobility via Adaptive Stiffness Control"
+    "Kresling Origami Locomotor Achieves Granular Terrain Mobility via Adaptive Stiffness Control",
+    "Samsung and LG Challenge Hyundai Motor for Hegemony in Humanoid Robot Supply Chains",
+    "Congressional Inquiry Highlights Compute Bottlenecks and Export Constraints in Quadruped and Humanoid Robotics",
+    "November 2026 Robotics Analysis Emphasizes Industrial Humanoid Maturation and Multi-Modal Spatial AI"
   ]
 }
