@@ -1,5 +1,5 @@
 {
-  "days_completed": 42,
+  "days_completed": 43,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -126,7 +126,10 @@
     "daad1d3fbf563e22b349fb0c0a1ab87f",
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
-    "19d7fbb0b72ba90e4f52583e85cbe959"
+    "19d7fbb0b72ba90e4f52583e85cbe959",
+    "dc204a447ec625783ada76e95701ad45",
+    "7cf97c11185e99d8c47235e260efab15",
+    "8dfd0ef92cb1949b2307d13889274787"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -254,12 +257,12 @@
     "890ad2341f65ef48d7a4d0a86d22e7f0",
     "38a61543a3519e551dc96dd6eb160221",
     "08f344259d84cce3e647b9579bf032f9",
-    "d49de091c47f311fa1c6c878e6fb5582"
+    "d49de091c47f311fa1c6c878e6fb5582",
+    "c237e60398749e4af24df9e4bcce5960",
+    "d3a424cceceaac77885898e5c9ab91ff",
+    "36e38f66ff48f3dd9aded6925474fbee"
   ],
   "recent_companies": [
-    "Invento Robotics (Robotics Firmware & Controls Intern)",
-    "Grayscale AI (Embedded Firmware Intern)",
-    "Starkey India (Computer Vision Intern)",
     "Solinas Integrity (Robotics Controls Intern)",
     "Cynlr (Cybernetics Laboratory) (Robotics Vision & Control Intern)",
     "Asimov Robotics (Robotics Firmware & Kinematics Intern)",
@@ -296,12 +299,12 @@
     "Miko (RN Chidakashi Technologies) (Firmware & Embedded Systems Intern)",
     "CynLr (Cybernetics Laboratory) (Robotics & Embedded Firmware Intern)",
     "Addverb Technologies (Embedded Systems & Edge-AI Intern)",
-    "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)"
+    "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)",
+    "Detect Technologies (Edge AI & Vision Systems Intern)",
+    "EyeROV (IROV Technologies) (Robotics Embedded Firmware Intern)",
+    "Hi-Tech Robotic Systemz (Robotics Kinematics & Software Intern)"
   ],
   "recent_headlines": [
-    "Physical AI's 'ChatGPT Moment' Brings Humanoid Robots to Workplaces",
-    "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-    "Robotics in 2026: A Historic Year for Humanoids and Physical AI",
     "NVIDIA GTC DC: 5 Robotics Partners, 2028 Quantum Goal",
     "Late to the race: Samsung and LG eye CES 2027 to debut bipedal humanoids",
     "Top 10 robotics stories of November 2026",
@@ -338,6 +341,9 @@
     "NVIDIA Dominates Humanoid AI Accelerator Market as Qualcomm and Intel Intensify Competition",
     "House robotics hearing questions Nvidia-Unitree ties and gaps in chip controls - CASRAI",
     "Top 10 robotics stories of November 2026 - The Robot Report",
-    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition - Counterpoint Research"
+    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition - Counterpoint Research",
+    "Top 10 Robotics Stories of November 2026 Highlights Autonomous Systems Scalability",
+    "House Robotics Hearing Scrutinizes Embedded Chip Ties and Compute Supply Chains",
+    "NVIDIA Dominates Humanoid AI Accelerators as Qualcomm and Intel Contest Edge Silicon"
   ]
 }
