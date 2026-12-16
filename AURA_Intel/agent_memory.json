@@ -1,5 +1,5 @@
 {
-  "days_completed": 43,
+  "days_completed": 44,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -129,7 +129,10 @@
     "19d7fbb0b72ba90e4f52583e85cbe959",
     "dc204a447ec625783ada76e95701ad45",
     "7cf97c11185e99d8c47235e260efab15",
-    "8dfd0ef92cb1949b2307d13889274787"
+    "8dfd0ef92cb1949b2307d13889274787",
+    "3e5aa59aa6ee85af821a598725443cde",
+    "1534de033196a2bbb170f8a3f783793d",
+    "0dfb33e021d845b3eaf82a4ae382ec3c"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -260,12 +263,12 @@
     "d49de091c47f311fa1c6c878e6fb5582",
     "c237e60398749e4af24df9e4bcce5960",
     "d3a424cceceaac77885898e5c9ab91ff",
-    "36e38f66ff48f3dd9aded6925474fbee"
+    "36e38f66ff48f3dd9aded6925474fbee",
+    "5317f28990110d0f4f756c46eb03fc25",
+    "c9df32f57639a02c5f3cf35668414ea4",
+    "3dffa53821e185cc200a8a652329b829"
   ],
   "recent_companies": [
-    "Solinas Integrity (Robotics Controls Intern)",
-    "Cynlr (Cybernetics Laboratory) (Robotics Vision & Control Intern)",
-    "Asimov Robotics (Robotics Firmware & Kinematics Intern)",
     "Mindgrove Technologies (Embedded Systems & Firmware Intern)",
     "Systemantics (Robotics Embedded Firmware Intern)",
     "Addverb Technologies (Robotics Controls & Kinematics Intern)",
@@ -302,12 +305,12 @@
     "Genrobotics / Mowito (Computer Vision & Autonomous Systems Intern)",
     "Detect Technologies (Edge AI & Vision Systems Intern)",
     "EyeROV (IROV Technologies) (Robotics Embedded Firmware Intern)",
-    "Hi-Tech Robotic Systemz (Robotics Kinematics & Software Intern)"
+    "Hi-Tech Robotic Systemz (Robotics Kinematics & Software Intern)",
+    "Ati Motors (Robotics Edge-AI & Firmware Intern)",
+    "Wobot.ai (Computer Vision & Robotics Intern)",
+    "Asimov Robotics (Embedded Systems & Robotics Intern)"
   ],
   "recent_headlines": [
-    "NVIDIA GTC DC: 5 Robotics Partners, 2028 Quantum Goal",
-    "Late to the race: Samsung and LG eye CES 2027 to debut bipedal humanoids",
-    "Top 10 robotics stories of November 2026",
     "Robotics in 2026: A Historic Year for Humanoids and Physical AI",
     "Samsung and LG Eye CES 2027 to Debut Bipedal Humanoid Robots",
     "NVIDIA Expands Infrastructure Across Energy, Healthcare, and Robotics Ecosystems",
@@ -344,6 +347,9 @@
     "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla, Xpeng Step Up Competition - Counterpoint Research",
     "Top 10 Robotics Stories of November 2026 Highlights Autonomous Systems Scalability",
     "House Robotics Hearing Scrutinizes Embedded Chip Ties and Compute Supply Chains",
-    "NVIDIA Dominates Humanoid AI Accelerators as Qualcomm and Intel Contest Edge Silicon"
+    "NVIDIA Dominates Humanoid AI Accelerators as Qualcomm and Intel Contest Edge Silicon",
+    "Top 10 Robotics Stories of November 2026 Highlight Humanoid Agility and Industrial Autonomy",
+    "Samsung and LG Target CES 2027 to Debut Next-Gen Bipedal Humanoids",
+    "NVIDIA Leads Humanoid AI Accelerator Market as Qualcomm, Intel, Tesla, and Xpeng Escalate Competition"
   ]
 }
