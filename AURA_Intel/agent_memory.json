@@ -1,5 +1,5 @@
 {
-  "days_completed": 45,
+  "days_completed": 46,
   "seen_job_hashes": [
     "a8868f8a127e23e37a3d818b9fa8951c",
     "6b5ec96d4e463b3f6cf3da74d99a2d2b",
@@ -135,7 +135,10 @@
     "0dfb33e021d845b3eaf82a4ae382ec3c",
     "441fdf019a875c65d34b5e8c420c6124",
     "b3eedcf69e4fa65191f53bb350531242",
-    "9cd413172f058e890e0733942c9599fe"
+    "9cd413172f058e890e0733942c9599fe",
+    "ab6efa14210b4b2bad20cc97fc973ebc",
+    "f6d89d6d59a287522e17ce6dcb0bef37",
+    "cb64f6fad82cf3f7079f27edb00e24d3"
   ],
   "seen_news_hashes": [
     "9a955abec21d7e08dee1ac16faa45f13",
@@ -272,12 +275,12 @@
     "3dffa53821e185cc200a8a652329b829",
     "3762f757208fe49043048452cfeaeb52",
     "fe945fd11a2802362c7934f5eaa79173",
-    "c23792f25d11fc2343801a123cbb38e9"
+    "c23792f25d11fc2343801a123cbb38e9",
+    "49cebf5ee3052a3043e3a10b9e491302",
+    "740d32c2ae99e4dca4aed23643fa9edf",
+    "251f20fafed8ce1170a03ced6ec09da1"
   ],
   "recent_companies": [
-    "Cron AI (Edge AI & Computer Vision Intern)",
-    "Ati Motors (Robotics Software & Embedded Intern)",
-    "Detect Technologies (Computer Vision & Edge AI Intern)",
     "Hi-Tech Robotic Systemz (Robotics Kinematics & Firmware Intern)",
     "CynLr (Cybernetics Laboratory) (Robotics Software & Embedded Vision Intern)",
     "Unbox Robotics (Autonomous Systems Firmware & Perception Intern)",
@@ -314,12 +317,12 @@
     "Asimov Robotics (Embedded Systems & Robotics Intern)",
     "Systemantics (Robotics Hardware & Firmware Intern)",
     "CynLr (Cybernetics Laboratory) (Computer Vision & Robotics Intern)",
-    "Gridbots Technologies (Edge AI & Embedded Systems Intern)"
+    "Gridbots Technologies (Edge AI & Embedded Systems Intern)",
+    "Addverb Technologies (Robotics Embedded Firmware Intern)",
+    "Tonbo Imaging (Computer Vision & Edge AI Intern)",
+    "Miko (RN Chidakashi Technologies) (Robotics Software & Motion Control Intern)"
   ],
   "recent_headlines": [
-    "LeBox: Self-Resetting Task Board for Real-World Robot Manipulation Evaluation",
-    "Top 10 Robotics Stories of November 2026 Highlight Surge in Warehouse Autonomy and Humanoid Maturation",
-    "Samsung and LG Eye CES 2027 to Debut Next-Gen Bipedal Humanoid Platforms",
     "Robotics in 2026: A Historic Year for Humanoids and Physical AI Embodiment",
     "Top 10 Robotics Stories Highlight Humanoid Actuation and Logistics Automation Surges",
     "Samsung and LG Target CES 2027 to Unveil Production-Ready Bipedal Humanoids",
@@ -356,6 +359,9 @@
     "NVIDIA Leads Humanoid AI Accelerator Market as Qualcomm, Intel, Tesla, and Xpeng Escalate Competition",
     "Top 10 Robotics Breakthroughs and Commercial Milestones",
     "Samsung and LG Eye CES 2027 to Debut Bipedal Humanoids",
-    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla Step Up"
+    "NVIDIA Leads Humanoid Robot AI Accelerator Market as Qualcomm, Intel, Tesla Step Up",
+    "Mega Framework in NVIDIA Omniverse Unlocks Large-Scale Warehouse Optimization",
+    "NVIDIA Accelerates Humanoid Robot Edge AI Dominance as Qualcomm and Tesla Compete",
+    "Humanoid Robots Advance Automotive Manufacturing at NVIDIA GTC Berlin"
   ]
 }
