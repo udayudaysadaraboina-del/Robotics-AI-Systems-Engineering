@@ -1,5 +1,106 @@
 [
   {
+    "date": "December 19, 2026",
+    "robotics_radar": [
+      {
+        "headline": "Mega Framework in NVIDIA Omniverse Unveiled for Warehouse Digital Twins & Fleet Optimization",
+        "company_or_lab": "NVIDIA / The Robot Report",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3Bpc0JDS0VMNTd5eWRGYlE5czVzb2xaVnczeE9UeThCR3l3dDZzVTRrWjFYY2I5S21HcEktSnc2MGpzZmlRUmNsdVpXRWtvLU9Ca0ZlZUdOY1NWV09LMFM2dm02R3ZQWmVDcG1Tck44ajBwOEF1VVAwak94MEprVUFsbEpWY1Z2aDRaWFY1TVFYcHZ3VElvMWZlWHJ4TkM4?oc=5",
+        "engineering_breakdown": [
+          "Integrates full-scale industrial physics simulation using Universal Scene Description (OpenUSD) with hardware-in-the-loop (HIL) testing.",
+          "Executes multi-agent route optimization and obstacle prediction across autonomous mobile robot (AMR) fleets prior to physical floor deployment.",
+          "Allows direct sensor synthesis for camera, LiDAR, and IMU data feeds to train Edge AI perception pipelines without real-world wear."
+        ],
+        "relevance_to_uday": "Bridges Uday's kinematics modeling in Python/NumPy directly into photorealistic physics simulation, showcasing how forward/inverse kinematics marry fleet-level digital twin planning."
+      },
+      {
+        "headline": "NVIDIA Dominates Humanoid AI Accelerator Landscape as Qualcomm, Intel, & Tesla Intensify Edge Compute Race",
+        "company_or_lab": "Counterpoint Research / NVIDIA",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM09NNUY1OWhkZElHbm1TcnBSdTdXTlhsQ21NTFJwd1lqMkI2c2sxOHVSVkZ6Z0RUYXBIUnQ5Ukk0S3ZpUmJSLXJBYjNxcjBzZGNhMWxwZXlRc1NRNW1FeTJqSF95TXY4TDNSU2JDWmhFeTNXRE1WXzU0NlIycFZTano0VzVXRlR0VENsVzFHWklhbEZlN3FZcDhB?oc=5",
+        "engineering_breakdown": [
+          "Spotlights the shift towards heterogeneous system-on-chip (SoC) architectures combining high-throughput tensor cores with low-latency real-time microcontrollers.",
+          "Emphasizes milliwatt-level edge inference budgets required for whole-body torque control and multimodal visual-tactile perception.",
+          "Benchmarks edge tensor throughput (INT8/FP8) against thermal dissipation constraints in dynamic humanoid bipedal joints."
+        ],
+        "relevance_to_uday": "Affirms Uday's dual-tier hardware architecture approach: ESP32 microsecond-level hardware interrupts for direct motor actuation combined with edge vision processing (YOLOv8)."
+      },
+      {
+        "headline": "Humanoid Manipulation Accelerates in Automotive Manufacturing Floors at NVIDIA GTC Berlin",
+        "company_or_lab": "NVIDIA / diginomica",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDNpdFUzcVdRUnQyZXZvNFE3YlE4QzRFdGhkX1FhcDMzUy1ia3dyUjJZSmFwdXNoT0E4V0diZFZoeUtrZjNsb0xkNElrQ1N6LWFTNlFWbEUxUFU0eEdYMFlyUlBaU2REUE1yMlR3NFQxSERvek5oUlUxSHp5UmZud2ZzeVV3MUNmX21NMk04a3lWMzlxNE1RdTlKWQ?oc=5",
+        "engineering_breakdown": [
+          "Showcases dexterous manipulation pipelines combining vision foundation models with sub-millimeter trajectory execution in vehicle assembly lines.",
+          "Employs real-time visual servoing and closed-loop position-force control to adaptively seat wire harnesses and fragile fasteners.",
+          "Mitigates sensor drift and occlusions through continuous kinematic recalibration against spatial markers."
+        ],
+        "relevance_to_uday": "Directly correlates with Uday's custom D-H Kinematics & real-time visual pose estimation pipelines, proving that industrial robotics demands tight integration between CV and multi-DOF end-effectors."
+      }
+    ],
+    "linkedin_post_draft": "Watching NVIDIA Omniverse and edge AI accelerators transform humanoid kinematics into industrial reality at GTC confirms one truth: \n\nSimulation and high-level AI are only as dependable as the determinism running on your embedded hardware.\n\nWhile foundation models predict trajectory and parse environments, real-world manipulation demands:\n1. Low-latency, deterministic interrupt handling (ISRs) on microcontrollers for sub-millisecond safety shutoffs.\n2. Closed-loop coordinate translation (D-H Kinematics) bridging 2D pixel coordinates to 3D Cartesian joint targets.\n3. Hardware-constrained edge compute optimizing edge models under rigid thermal limits.\n\nIn my projects\u2014from building AuraReflex on ESP32 to developing YOLOv8-pose monitoring pipelines\u2014I've focused on closing this exact loop between hardware firmware and computer vision.\n\nAre you building digital twins before flashing firmware, or validating edge inference straight on physical hardware? Would love to hear your approach!\n\n#Robotics #EmbeddedSystems #EdgeAI #NVIDIAOmniverse #ComputerVision #ESP32 #Kinematics",
+    "matched_internships": [
+      {
+        "role_title": "Robotics & Perception Intern",
+        "company_name": "Ati Motors",
+        "location": "Bengaluru, Karnataka, India",
+        "apply_url": "https://www.atimotors.com/careers",
+        "ats_match_score": 93,
+        "lead_project_to_pitch": "Emergency Patient Monitoring System (YOLOv8-Pose + OpenCV)",
+        "why_it_matches": "Ati Motors builds autonomous industrial mobile robots (Sherpa) requiring robust real-time edge vision, spatial perception, and embedded telemetry matching Uday's CV and Python control stack.",
+        "tailored_resume_bullet": "Engineered real-time OpenCV & YOLOv8-Pose edge inference pipeline achieving 30+ FPS low-latency spatial tracking, integrating serial telemetry hooks for automated emergency state response.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ati%20Motors%20Robotics%20Recruiter%20Hiring%20Engineering",
+        "cold_dm_template": "Hi [Name], loved Ati Motors' Sherpa deployments! As an Amrita S3 Robotics student, I built a 30+ FPS YOLOv8-Pose spatial monitoring pipeline and ESP32 hardware ISR drivers. Would love to bring my edge vision & firmware skills to Ati's robotics team as an intern. Portfolio: https://tinyurl.com/uday-robotics",
+        "step_by_step_apply_guide": [
+          "Review Ati Motors' vehicle perception specs and Sherpa navigation briefs on their website.",
+          "Navigate to https://www.atimotors.com/careers and locate Robotics / Perception openings.",
+          "Submit resume highlighting OpenCV, YOLOv8 pose estimation, and ESP32 serial communication.",
+          "Include portfolio link (https://udayudaysadaraboina-del.github.io/Robotics-AI-Systems-Engineering/).",
+          "Send the 280-char cold DM to Ati Motors engineering leads via LinkedIn."
+        ]
+      },
+      {
+        "role_title": "Embedded Firmware Intern",
+        "company_name": "Euler Motors",
+        "location": "New Delhi / Bengaluru, India",
+        "apply_url": "https://www.eulermotors.com/careers",
+        "ats_match_score": 90,
+        "lead_project_to_pitch": "AuraReflex (ESP32 C++ Deterministic ISR & Actuation)",
+        "why_it_matches": "Euler Motors engineers commercial electric vehicles requiring rock-solid C++ RTOS, sensor interrupt service routines, and motor controller firmware perfectly aligned with Uday's ESP32 engineering.",
+        "tailored_resume_bullet": "Developed sub-millisecond deterministic C++ interrupt service routines (ISRs) on ESP32 microcontrollers, optimizing hardware response latency and fail-safe actuation routines under strict cycle limits.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Euler%20Motors%20Embedded%20Firmware%20Engineering%20Lead",
+        "cold_dm_template": "Hi [Name], Euler Motors' EV powertrain architecture is exceptional! As a Robotics & AI undergrad, I design bare-metal/FreeRTOS C++ ISR routines on ESP32 with sub-ms determinism. I'd love to contribute to Euler's embedded firmware team as an intern. Portfolio: https://tinyurl.com/uday-robotics",
+        "step_by_step_apply_guide": [
+          "Inspect Euler Motors' powertrain firmware and battery management software stack descriptions.",
+          "Apply via https://www.eulermotors.com/careers or their official LinkedIn jobs page.",
+          "Feature ESP32 C++ ISR, timer interrupts, and RTOS principles prominently at the top of the resume.",
+          "Attach portfolio and GitHub repo links (Robotics_HQ).",
+          "Message an Embedded Systems Team Lead on LinkedIn using the provided DM template."
+        ]
+      },
+      {
+        "role_title": "Computer Vision & Edge Systems Intern",
+        "company_name": "Detect Technologies",
+        "location": "Chennai, Tamil Nadu, India",
+        "apply_url": "https://detecttechnologies.com/careers/",
+        "ats_match_score": 88,
+        "lead_project_to_pitch": "3-DOF D-H Kinematics Visual Simulator & CustomTkinter GUI",
+        "why_it_matches": "Detect Technologies builds industrial edge vision and automation hardware for hazardous environments; Uday's fusion of OpenCV computer vision, Kinematics math, and desktop UI fits their R&D lab.",
+        "tailored_resume_bullet": "Designed interactive kinematics simulation and visual monitoring interface using CustomTkinter and OpenCV, parsing multi-axis coordinates with NumPy for predictive spatial trajectory verification.",
+        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Detect%20Technologies%20Computer%20Vision%20Hiring",
+        "cold_dm_template": "Hi [Name], Detect's edge vision inspection tech sets the benchmark in industrial AI. I build real-time YOLOv8 OpenCV vision pipelines and multi-DOF kinematic controllers in Python/C++. I'd love to intern with your CV team. Portfolio: https://tinyurl.com/uday-robotics",
+        "step_by_step_apply_guide": [
+          "Examine Detect's industrial AI inspection systems (T-Pulse suite).",
+          "Visit https://detecttechnologies.com/careers/ and submit for Edge AI / CV internship postings.",
+          "Tailor resume focusing on real-time OpenCV processing, YOLOv8 pipeline optimization, and CustomTkinter telemetry.",
+          "Provide direct GitHub links to Robotics_HQ code implementations.",
+          "Connect with Detect's engineering managers in Chennai via LinkedIn with the DM script."
+        ]
+      }
+    ],
+    "skill_gap_radar": "Modern warehouse and humanoid platforms (such as NVIDIA Omniverse and Ati Motors) increasingly require ROS 2 (Humble/Iron) node orchestration and URDF physics modeling to interface edge CV models with multi-joint actuators. Next step: Wrap the existing 3-DOF D-H Kinematics script into a standard ROS 2 Python publisher/subscriber node publishing joint trajectories over standard 'sensor_msgs/JointState' topics.",
+    "daily_networking_action": "Reach out to an engineering recruiter or perception lead at Ati Motors and Euler Motors on LinkedIn. Send the personalized cold DM referencing your ESP32 deterministic ISR latency metrics and YOLOv8-pose OpenCV tracking project.",
+    "day_number": 47
+  },
+  {
     "date": "December 18, 2026",
     "robotics_radar": [
       {
@@ -2705,98 +2806,6 @@
         "headline": "NVIDIA works with global robotics leaders to make physical AI a reality - The Robot Report",
         "company_or_lab": "Big Tech Robotics",
         "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEU2M0t6WXozNUZQSF9YNTJjY1pfWkdNYTJ5SGJFYWhhZ3JqQURDc2YwVkU0LUY3UGppMUQ4X3dvWTNBQ3hOc1hYQmwxeU1aVzVQeUgxZWlWZzE0OHNsYUprOUNWSFEzMjhiTGY5OVowZzBpVlFWckJTM0xDR2s2QWhZUXpaT1ZHaGZvaXN2T0VXQ2J4QnJOb09VOGNsaGFYVUE?oc=5",
-        "engineering_breakdown": [
-          "Live physical AI / robotics update captured via AURA-INTEL RSS recon.",
-          "Demonstrates industry shift toward low-latency edge perception and deterministic actuation."
-        ],
-        "relevance_to_uday": "Directly complements your YOLOv8-Pose vision pipeline and ESP32 hardware interrupt (ISR) architecture."
-      }
-    ],
-    "linkedin_post_draft": "As Physical AI moves from cloud simulations to edge hardware, the real bottleneck isn't just model size\u2014it's deterministic latency.\n\nWhile building AuraReflex (an ESP32 C++ interrupt-driven reaction analyzer) and my YOLOv8-Pose patient monitoring bench, switching from software polling to hardware ISRs (IRAM_ATTR) and structured 115200-baud UART telemetry made all the difference in sub-180ms response times.\n\nHow are you bridging Python Edge-AI vision with microcontroller firmware in your robotics builds?\n\n#Robotics #EmbeddedSystems #EdgeAI #ESP32 #ComputerVision #PhysicalAI",
-    "matched_internships": [
-      {
-        "role_title": "Robotics & Embedded Firmware Intern",
-        "company_name": "CynLr (Cybernetics Laboratory)",
-        "location": "Bengaluru, India",
-        "apply_url": "https://www.linkedin.com/jobs/search/?keywords=CynLr+Robotics+Intern&location=India",
-        "ats_match_score": 94,
-        "lead_project_to_pitch": "Emergency Patient Monitoring & Fall Detection System",
-        "why_it_matches": "CynLr builds visual object intelligence for robotic arms, matching your YOLOv8-Pose + OpenCV + 3-DOF kinematics stack.",
-        "tailored_resume_bullet": "Engineered a real-time YOLOv8-Pose & OpenCV visual perception pipeline integrated with an ESP32 UART hardware controller (<180ms latency, 96% detection accuracy).",
-        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=CynLr+Robotics+Engineer",
-        "cold_dm_template": "Hi! I'm an S3 Robotics & AI student at Amrita building YOLOv8-Pose + ESP32 embedded vision systems. Loved CynLr's visual robotics work\u2014would love to connect! Portfolio: https://udayudaysadaraboina-del.github.io/Robotics-AI-Systems-Engineering/",
-        "step_by_step_apply_guide": [
-          "Open the Direct Apply Link and filter for active internship/research openings at CynLr.",
-          "Include the tailored YOLOv8-Pose + ESP32 resume bullet at the top of your projects section.",
-          "Send the Cold LinkedIn DM to a Robotics Engineer on their team with your live 3D WebGL portfolio link."
-        ]
-      },
-      {
-        "role_title": "Embedded Systems & Edge-AI Intern",
-        "company_name": "Addverb Technologies",
-        "location": "Noida / Bengaluru, India",
-        "apply_url": "https://www.linkedin.com/jobs/search/?keywords=Addverb+Embedded+Robotics+Intern&location=India",
-        "ats_match_score": 91,
-        "lead_project_to_pitch": "AuraReflex \u2014 Real-Time Dual-Channel Reaction Analyzer",
-        "why_it_matches": "Addverb's industrial warehouse robots rely on deterministic C++ firmware, hardware interrupts, and serial telemetry.",
-        "tailored_resume_bullet": "Developed interrupt-driven ESP32 C++ firmware (IRAM_ATTR ISRs, microsecond non-blocking state machine) paired with a multi-threaded Python CustomTkinter telemetry dashboard at 115200 baud.",
-        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Addverb+Embedded+Systems",
-        "cold_dm_template": "Hi! I'm an S3 B.Tech Robotics & AI student specializing in interrupt-driven ESP32 C++ firmware and Edge-AI. Would love to connect and learn about Embedded internships at Addverb!",
-        "step_by_step_apply_guide": [
-          "Click the Direct Apply Link to view Addverb's current university internship listings.",
-          "Highlight your AuraReflex C++ ISR state-machine architecture in your application.",
-          "Connect with an Embedded Team Lead using the LinkedIn People Search link."
-        ]
-      },
-      {
-        "role_title": "Computer Vision & Autonomous Systems Intern",
-        "company_name": "Genrobotics / Mowito",
-        "location": "Thiruvananthapuram / Kochi / Bengaluru",
-        "apply_url": "https://www.linkedin.com/jobs/search/?keywords=Genrobotics+OR+Mowito+Robotics+Intern&location=India",
-        "ats_match_score": 89,
-        "lead_project_to_pitch": "Emergency Patient Monitoring & Fall Detection System",
-        "why_it_matches": "Kerala and Bengaluru robotics companies actively recruit Amrita B.Tech students with hands-on C++, OpenCV, and kinematics portfolios.",
-        "tailored_resume_bullet": "Built a 3-DOF Denavit-Hartenberg kinematic simulator and real-time OpenCV/YOLOv8-Pose vision-to-hardware actuation bench.",
-        "linkedin_people_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genrobotics+Robotics+Engineer",
-        "cold_dm_template": "Hi! I'm an S3 Robotics & AI student at Amrita (Amritapuri) building embedded C++ & YOLOv8-Pose robotic systems. Would love to connect regarding internship opportunities!",
-        "step_by_step_apply_guide": [
-          "Check the LinkedIn job search link and Genrobotics career page for Kerala-based internships.",
-          "Attach your live GitHub Pages 3D portfolio URL in the application form.",
-          "Message an Amrita alumni or engineer at Genrobotics using the cold DM template."
-        ]
-      }
-    ],
-    "skill_gap_radar": "Trending Skill: ROS 2 (Humble/Jazzy) micro-ROS on ESP32. Weekend 2-Hour Micro-Build: Add a `ros2_serial_bridge.py` node to your AuraReflex repository that publishes reaction-time serial packets (`RESULT:1,245`) as a standard `std_msgs/Int32` ROS 2 topic.",
-    "daily_networking_action": "Send 2 connection requests to Robotics Engineers at CynLr and Genrobotics using the Cold LinkedIn DM templates in today's email."
-  },
-  {
-    "date": "November 18, 2026",
-    "day_number": 17,
-    "robotics_radar": [
-      {
-        "headline": "Nvidia wants the robotics full-stack. What happens to humanoids? - Fierce Sensors",
-        "company_or_lab": "Big Tech Robotics",
-        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0tKcS1UZnUyRXM3b0VFYm5BdUtEMkFRcHZlcnJrc2p1eEEyZEs0MEQtY1Z0Rm8wRmltMzlJVmw2SzA0R2hKdmlaVHM3LW5lYXJYWGxWb1p0MWpZeV83WkYzc2hjakVReE9Ua2FGelkwb2RiZURwcG4tZi15ODM3TlJGbEp6dU51ZkpvcVBtWFE2UQ?oc=5",
-        "engineering_breakdown": [
-          "Live physical AI / robotics update captured via AURA-INTEL RSS recon.",
-          "Demonstrates industry shift toward low-latency edge perception and deterministic actuation."
-        ],
-        "relevance_to_uday": "Directly complements your YOLOv8-Pose vision pipeline and ESP32 hardware interrupt (ISR) architecture."
-      },
-      {
-        "headline": "Physical AI depends on sensor redundancy. Does it need Nvidia redundancy too? - Fierce Sensors",
-        "company_or_lab": "Big Tech Robotics",
-        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDM2QzN1eUN0THBHRnZ2YlMwVzJwRkNaNnYweG12cjM0ZFdmb09TQ0hhOGoybm9vUE1jWWxYYk5XeWRzZlVIUWFqb2xrSXN2Um5zQXoyeUhqMWVtQmpibmVEaGx2SF9EWVhpNGt4ME5zZFpNVUVfSFN6R3g4Mm42N3BYRV9YUzZwZV9lRXFfQnR0eFUwYklSMWI0bWVPVTAzX2dRUmQ3b2RmUFdKd3ZBZDhldjRJZ1o0?oc=5",
-        "engineering_breakdown": [
-          "Live physical AI / robotics update captured via AURA-INTEL RSS recon.",
-          "Demonstrates industry shift toward low-latency edge perception and deterministic actuation."
-        ],
-        "relevance_to_uday": "Directly complements your YOLOv8-Pose vision pipeline and ESP32 hardware interrupt (ISR) architecture."
-      },
-      {
-        "headline": "Nvidia Isaac and GR00T: The Race for Robot AI Platform Dominance - Science Monitor - \uc0ac\uc774\uc5b8\uc2a4\ubaa8\ub2c8\ud130",
-        "company_or_lab": "Big Tech Robotics",
-        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YSFY1NEJMVEZDMGFkOW9mdHRWUU1Kb3FucGs5T1I1S0Rkb3VVa3A1N3phTEllakI5RVhJOEhIZWQzTklYNTc3VmJBOE93c0RxMHNtVHROVEZHY0FZbWtod1VyZ3V5UEJnQUljRmRYTDVnZXRncXpsRA?oc=5",
         "engineering_breakdown": [
           "Live physical AI / robotics update captured via AURA-INTEL RSS recon.",
           "Demonstrates industry shift toward low-latency edge perception and deterministic actuation."
